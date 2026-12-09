@@ -1,0 +1,1390 @@
+{
+  "date": "2026-12-09",
+  "branch": "CONFERNCE-READY",
+  "commit": "9d651f51c82a4cbd8a17220657967c0d1e1a98f1",
+  "method": "Read-only headless Unreal export; no asset saves, gameplay or headset test. World positions are placed-map values.",
+  "audit": {
+    "engine": "5.8.4-58902052+++UE5+Release-5.8",
+    "blueprints": {
+      "/Game/QUBED/Interaction/Table/BP_CalibrationRoot": [
+        {
+          "name": "CentreProp_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: 10.000000, z: -0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightPops_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: 9.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightPops_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: 9.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftProps_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: -9.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftProps_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: -9.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "Props_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "VirtaulTable_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -0.000000, y: -83.162260, z: -46.000001}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.500000, y: 0.500000, z: 0.500000}>",
+          "mesh": "/Game/ThirdParty/SciFiWorld/Meshes/SM_LabDesk03_2.SM_LabDesk03_2",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -0.000019, y: -119.758461, z: -0.000011}, max: {x: 125.559986, y: 119.758461, z: 90.037357}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "VirtaulTable_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -0.000000, y: -83.162260, z: -46.000001}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.500000, y: 0.500000, z: 0.500000}>",
+          "mesh": "/Game/ThirdParty/SciFiWorld/Meshes/SM_LabDesk03_2.SM_LabDesk03_2",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -0.000019, y: -119.758461, z: -0.000011}, max: {x: 125.559986, y: 119.758461, z: 90.037357}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "TableAnchor_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "CentreProp_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: 10.000000, z: -0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "HandResetAnchor_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -50.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "DefaultSceneRoot_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "TabletopCollision_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -51.900000, z: -1.500000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 60.000000, y: 31.500000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "TabletopCollision_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -51.900000, z: -1.500000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 60.000000, y: 31.500000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "HandResetAnchor_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -50.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "2ndProp_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: -10.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "TableAnchor_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "Props_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "2ndProp_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: -60.000000, y: -10.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        }
+      ],
+      "/Game/QUBED/Interaction/Table/BP_CalibrationManager": [
+        {
+          "name": "RightTarget_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 20.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftTarget_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -20.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftHandSkeletalMesh_GEN_VARIABLE",
+          "class": "SkeletalMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: -0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftHandSkeletalMesh_GEN_VARIABLE",
+          "class": "SkeletalMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: -0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftTrigger_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftTrigger_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftGhostHand_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+          "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftGhostHand_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+          "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "LeftTarget_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -20.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "CalibrationTargets_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightGhostHand_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+          "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "CalibrationTargets_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "DefaultSceneRoot_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "CalibrationPulse_GEN_VARIABLE",
+          "class": "NiagaraComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "CalibrationPulse_GEN_VARIABLE",
+          "class": "NiagaraComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightTarget_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 20.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightGhostHand_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+          "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightHandSkeletalMesh_GEN_VARIABLE",
+          "class": "SkeletalMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightHandSkeletalMesh_GEN_VARIABLE",
+          "class": "SkeletalMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightTrigger_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "RightTrigger_GEN_VARIABLE",
+          "class": "BoxComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        }
+      ],
+      "/Game/QUBED/Interaction/QR_Code/Gravity/BP_QRCube_G": [
+        {
+          "name": "FaceLabel_A_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_A_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_A_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_B_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: -102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_A_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_B_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_B_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_B_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: -102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualBody_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualBody_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualFaces_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRDown_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -0.000001, z: -97.156268}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRDown_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -0.000001, z: -97.156268}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRUp_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000005, z: 93.325298}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRUp_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000005, z: 93.325298}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "IsdkGrabbable_GEN_VARIABLE",
+          "class": "IsdkGrabbableComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 12.000000, y: 12.000000, z: 12.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "IsdkGrabbable_GEN_VARIABLE",
+          "class": "IsdkGrabbableComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 12.000000, y: 12.000000, z: 12.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_C_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_C_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_E_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "Cube_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.017500, y: 0.017500, z: 0.017500}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualFaces_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_F_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_F_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_F_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_F_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_E_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_C_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_E_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_E_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_D_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: -102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_D_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_D_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_D_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: -102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_C_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        }
+      ],
+      "/Game/QUBED/Interaction/QR_Code/Energy/BP_QRCube_E": [
+        {
+          "name": "FaceLabel_A_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_A_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_A_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_B_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: -102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_A_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_B_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_B_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_B_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: -102.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualBody_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualBody_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualFaces_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRDown_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -0.000001, z: -97.156268}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRDown_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -0.000001, z: -97.156268}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRUp_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000005, z: 93.325298}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ArrowQRUp_GEN_VARIABLE",
+          "class": "ArrowComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000005, z: 93.325298}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "IsdkGrabbable_GEN_VARIABLE",
+          "class": "IsdkGrabbableComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 12.000000, y: 12.000000, z: 12.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "IsdkGrabbable_GEN_VARIABLE",
+          "class": "IsdkGrabbableComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 12.000000, y: 12.000000, z: 12.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_C_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_C_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_E_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "Cube_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 0.017500, y: 0.017500, z: 0.017500}>",
+          "mesh": "/Game/QUBED/Environment/Props/tesseract-cube/source/Tesseract_Cube.Tesseract_Cube",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -100.000000, y: -100.000015, z: -100.000015}, max: {x: 100.000000, y: 100.000015, z: 100.000015}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "QRVisualFaces_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_F_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_F_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_F_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_F_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_E_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_C_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_E_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_E_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: -102.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_D_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: -102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_D_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ScanRing_D_GEN_VARIABLE",
+          "class": "StaticMeshComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.500000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.800000, y: 1.800000, z: 1.800000}>",
+          "mesh": "/Engine/BasicShapes/Plane.Plane",
+          "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_D_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: -102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "FaceLabel_C_GEN_VARIABLE",
+          "class": "TextRenderComponent",
+          "relative_location": "<Struct 'Vector' {x: 102.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        }
+      ],
+      "/Game/QUBED/Interaction/QR_Code/Session/BP_DemoSessionManager": [
+        {
+          "name": "DefaultSceneRoot_GEN_VARIABLE",
+          "class": "SceneComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ConferenceAudio_GEN_VARIABLE",
+          "class": "AudioComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        },
+        {
+          "name": "ConferenceAudio_GEN_VARIABLE",
+          "class": "AudioComponent",
+          "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+          "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+          "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+          "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+        }
+      ]
+    },
+    "actors": [
+      {
+        "name": "BP_CalibrationRoot_C_1",
+        "class": "/Game/QUBED/Interaction/Table/BP_CalibrationRoot.BP_CalibrationRoot_C",
+        "transform": "<Struct 'Transform' {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -508.646834, y: 410.000002, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+        "components": [
+          {
+            "name": "DefaultSceneRoot",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -508.646834, y: 410.000002, z: 91.547419}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: -89.999999, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 2.000000, y: 2.000000, z: 2.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -508.646834, y: 410.000002, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -508.646834, y: 410.000002, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "BillboardComponent_1",
+            "class": "BillboardComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 0.500000, y: 0.500000, z: 0.500000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -508.646834, y: 410.000002, z: 91.547419}, scale3d: {x: 0.500000, y: 0.500000, z: 0.500000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -508.646834, y: 410.000002, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "TableAnchor",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -508.646834, y: 410.000002, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -508.646834, y: 410.000002, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "VirtaulTable",
+            "class": "StaticMeshComponent",
+            "relative_location": "<Struct 'Vector' {x: -0.000000, y: -83.162260, z: -46.000001}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 0.500000, y: 0.500000, z: 0.500000}>",
+            "mesh": "/Game/ThirdParty/SciFiWorld/Meshes/SM_LabDesk03_2.SM_LabDesk03_2",
+            "mesh_bounds": "<Struct 'Box' {min: {x: -0.000019, y: -119.758461, z: -0.000011}, max: {x: 125.559986, y: 119.758461, z: 90.037357}, is_valid: True}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -674.971355, y: 410.000000, z: -0.452582}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -612.191371, y: 410.000000, z: 44.566091}>, <Struct 'Vector' {x: 62.780004, y: 119.758462, z: 45.018684}>, 139.95907592773438)"
+          },
+          {
+            "name": "Props",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -508.646834, y: 410.000002, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -508.646834, y: 410.000002, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "LeftProps",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -60.000000, y: -9.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -628.646834, y: 392.000000, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -628.646834, y: 392.000000, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "RightPops",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -60.000000, y: 9.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -628.646834, y: 428.000000, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -628.646834, y: 428.000000, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "CentreProp",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -60.000000, y: 10.000000, z: -0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -628.646834, y: 430.000000, z: 91.547418}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -628.646834, y: 430.000000, z: 91.547418}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "2ndProp",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -60.000000, y: -10.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -628.646834, y: 390.000000, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -628.646834, y: 390.000000, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "HandResetAnchor",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: -50.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -608.646834, y: 410.000000, z: 91.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -608.646834, y: 410.000000, z: 91.547419}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "TabletopCollision",
+            "class": "BoxComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: -51.900000, z: -1.500000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "box_extent": "<Struct 'Vector' {x: 60.000000, y: 31.500000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -612.446834, y: 410.000000, z: 88.547419}, scale3d: {x: 2.000000, y: 2.000000, z: 2.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -612.446834, y: 410.000000, z: 88.547419}>, <Struct 'Vector' {x: 63.000001, y: 120.000001, z: 2.000000}>, 135.5470428466797)"
+          }
+        ]
+      },
+      {
+        "name": "BP_CalibrationManager_C_1",
+        "class": "/Game/QUBED/Interaction/Table/BP_CalibrationManager.BP_CalibrationManager_C",
+        "transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 408.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "components": [
+          {
+            "name": "DefaultSceneRoot",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: -596.604803, y: 408.131342, z: 94.499122}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 408.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 408.131342, z: 94.499122}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "BillboardComponent_1",
+            "class": "BillboardComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 0.500000, y: 0.500000, z: 0.500000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 408.131342, z: 94.499122}, scale3d: {x: 0.500000, y: 0.500000, z: 0.500000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 408.131342, z: 94.499122}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "CalibrationTargets",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 408.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 408.131342, z: 94.499122}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "LeftTarget",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: -20.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 428.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 428.131342, z: 94.499122}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "LeftGhostHand",
+            "class": "StaticMeshComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+            "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+            "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 428.131342, z: 94.499122}, scale3d: {x: 0.080000, y: 0.050000, z: 0.020000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 428.131342, z: 94.499122}>, <Struct 'Vector' {x: 4.000000, y: 2.500000, z: 1.000000}>, 4.000000476837158)"
+          },
+          {
+            "name": "LeftTrigger",
+            "class": "BoxComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 428.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 428.131342, z: 94.499122}>, <Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>, 15.36229133605957)"
+          },
+          {
+            "name": "LeftHandSkeletalMesh",
+            "class": "SkeletalMeshComponent",
+            "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: -0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.707107, w: -0.707107}, translation: {x: -591.604803, y: 428.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -599.971092, y: 426.664192, z: 92.573567}>, <Struct 'Vector' {x: 10.602047, y: 7.295300, z: 3.851089}>, 13.433379173278809)"
+          },
+          {
+            "name": "RightTarget",
+            "class": "SceneComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 20.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 388.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 388.131342, z: 94.499122}>, <Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, 0.0)"
+          },
+          {
+            "name": "RightGhostHand",
+            "class": "StaticMeshComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 0.080000, y: 0.050000, z: 0.020000}>",
+            "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+            "mesh_bounds": "<Struct 'Box' {min: {x: -50.000000, y: -49.999996, z: -50.000000}, max: {x: 50.000000, y: 50.000004, z: 50.000000}, is_valid: True}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 388.131342, z: 94.499122}, scale3d: {x: 0.080000, y: 0.050000, z: 0.020000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 388.131342, z: 94.499122}>, <Struct 'Vector' {x: 4.000000, y: 2.500000, z: 1.000000}>, 4.000000476837158)"
+          },
+          {
+            "name": "RightTrigger",
+            "class": "BoxComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "box_extent": "<Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: -596.604803, y: 388.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -596.604803, y: 388.131342, z: 94.499122}>, <Struct 'Vector' {x: 10.000000, y: 10.000000, z: 6.000000}>, 15.36229133605957)"
+          },
+          {
+            "name": "RightHandSkeletalMesh",
+            "class": "SkeletalMeshComponent",
+            "relative_location": "<Struct 'Vector' {x: -5.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.707107, w: -0.707107}, translation: {x: -591.604803, y: 388.131342, z: 94.499122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: -599.971084, y: 389.598492, z: 92.573564}>, <Struct 'Vector' {x: 10.602038, y: 7.295284, z: 3.851091}>, 13.433363914489746)"
+          },
+          {
+            "name": "CalibrationPulse",
+            "class": "NiagaraComponent",
+            "relative_location": "<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>",
+            "relative_rotation": "<Struct 'Rotator' {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+            "relative_scale3d": "<Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>",
+            "world_transform": "<Struct 'Transform' {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+            "world_bounds": "(<Struct 'Vector' {x: 0.000000, y: 0.000000, z: 0.000000}>, <Struct 'Vector' {x: 1.000000, y: 1.000000, z: 1.000000}>, 1.0)"
+          }
+        ]
+      }
+    ],
+    "world_to_meters": 100.0
+  },
+  "source_sha256": {
+    "Content/QUBED/Interaction/Table/BP_CalibrationManager.uasset": "3fde28f975d11ed604013d043a277c5f9fd73c98ab03d0fc7024a0e0c274fdaf",
+    "Content/QUBED/Interaction/Table/BP_CalibrationRoot.uasset": "50307767a842ad11e7fedf34da765dc703703de847d418a4562781d2f2de2a13",
+    "Content/QUBED/Interaction/QR_Code/BP_QRCube_OG.uasset": "9b58397c252a6064165c3fb05c2e1b2b4c13e9a53ec0004a76d08721212b9595",
+    "Content/QUBED/Interaction/QR_Code/Energy/BP_QRCube_E.uasset": "044405495df155ed253f2bf5c1213a75c0b62f95accd14288d228b8cf9fcece2",
+    "Content/QUBED/Interaction/QR_Code/Gravity/BP_QRCube_G.uasset": "6834dced2bfd44a8494e9cda1343820a774da4e0965972bad601dc3d98170358",
+    "Content/ConferenceDemo_Laboratory.umap": "e47488a784c78caabe3970f962b1ca73785538af8a0171f03153a32c38f2d63f"
+  },
+  "export_sha256": {
+    "audit.json": "7c1753714c2563274085aebd6542b8d511cf10b5c7777a4baa81fefede58a1a4",
+    "BP_CalibrationManager_C_1_placed.t3d": "fa8676ca7625de71c3ff5c3fcd629ac10b6112ede7149c3e9ea11adc713610b8",
+    "BP_CalibrationManager_defaults.t3d": "93b05de012f7c7360364f1fbafc4ef70835f7db4ee738f851afd161b2bfcef55",
+    "BP_CalibrationManager__EventGraph.t3d": "69650e8cf2a4270df95e912f1242c8516bc0180589a0a0eda3e670addb32f72e",
+    "BP_CalibrationManager__LogCalibrationHeightSnapshot.t3d": "45743e9d6245e318345ff84b3f50670266199ab0c7a715803615bdb756d8e778",
+    "BP_CalibrationManager__PlayCalibrationPulse.t3d": "15774bdc594d2e59b036934ca2d6093ee98b0b51e4d1eed727f817afc6d35b65",
+    "BP_CalibrationManager__UserConstructionScript.t3d": "750aacc07f71ab136d611682e3fa960e5167fd71a033c5bb4df2d31b847ca3c3",
+    "BP_CalibrationRoot_C_1_placed.t3d": "2dc7aa7cd890a3f5e1625f5143155b2fb9099318e6fa72b4e076e1e4bf67d357",
+    "BP_CalibrationRoot_defaults.t3d": "fd975d77265716c1f52b523a08d6d4e1ae7ca1d949104c1742b68d125b27c42f",
+    "BP_CalibrationRoot__EventGraph.t3d": "728c5becac8352a8e3da0290045b63780433db7b1075bce9cdd7e9707e8ffd04",
+    "BP_CalibrationRoot__UserConstructionScript.t3d": "02e0430b3220e9e6db53218a8ce4d7a416df438397615da4565009c21709759d",
+    "BP_DemoSessionManager_defaults.t3d": "70cac21e02ae70961b426c3c52d39a5d244c0f5d805ce1c891b236a059e05eff",
+    "BP_DemoSessionManager__ApplyCoreEndingVisual.t3d": "aaac93552805f80f34e85a1c0ae4c2d99ce511d33df0aa05c9b6cedf3df591b3",
+    "BP_DemoSessionManager__EventGraph.t3d": "e13999830e66f98e462601ed6cd95cc4857d14d561521f3258bf49b9d12ce79e",
+    "BP_DemoSessionManager__PlayConferenceSound.t3d": "437b67c871e4d2952b87baeb6ffe0fbf0da88fc5260aa03dffe83dca93388669",
+    "BP_DemoSessionManager__ShowConferenceFeedback.t3d": "e1ddfb0d704c74c8992a85319d9a6dff57834370e9a763728616dac4f6786fdf",
+    "BP_DemoSessionManager__UserConstructionScript.t3d": "1640209fdc8399d92cdb2e6367be1bb6b176889db966f22b7b6bfaf653a81594",
+    "BP_QRCube_E_defaults.t3d": "7b9faf33af6e66c4dab59c40e78b95f80196db6898627b0e016b58c4c8454662",
+    "BP_QRCube_E__AlignCompletedScanFace.t3d": "581557f83aa3cf970fdd5f8ae459b4402a66da1c88129487e4a1f54df7082885",
+    "BP_QRCube_E__EventGraph.t3d": "7c34bd89b733d4af69081dbd2d96005346f5b7bf1e84a1605f7f77c96c5f69c9",
+    "BP_QRCube_E__UserConstructionScript.t3d": "e512d035dbda83f1ba7bf0a734bce0e0f6d4394d4eabbe2b558e5c631c55648d",
+    "BP_QRCube_G_defaults.t3d": "220d7c6082060830daa3bd765cc1c49e24a7fd29a3a7a77b6b85995aa2394c2c",
+    "BP_QRCube_G__AlignCompletedScanFace.t3d": "8d02dc69fa615711e9dcd21718eea3512203183c34ff66778bea11d0e44fca01",
+    "BP_QRCube_G__EventGraph.t3d": "1feef50c84fe7e05880003532cb971840eac242f24a2c1f87b6526352c100805",
+    "BP_QRCube_G__UserConstructionScript.t3d": "30552c1c77cf4921097d57f1d607c49828cbd0bd23038073488fe87e4ebc4954"
+  },
+  "physical": {
+    "cube_edge_mm": 35,
+    "status": "Developer documented; not independently measured",
+    "cloth_coordinates": null,
+    "cloth_verified": false
+  }
+}

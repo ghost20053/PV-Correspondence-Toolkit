@@ -1,0 +1,19 @@
+{
+  "status": "Adaptable project-derived setup; not an exact conference cloth reproduction",
+  "sheet_mm": [550, 400],
+  "origin_from_top_left_mm": [275, 300],
+  "coordinate_convention": "Origin at proposed hand midpoint; x right, y forward away from player",
+  "hand_spacing_mm": 300,
+  "hand_spacing_basis": "Selected midpoint of verified 200-400 mm tracked calibration-sphere separation range; palm-to-sphere correspondence requires headset check",
+  "hand_marker_mm": [90, 50],
+  "cube_edge_mm": 35,
+  "centres_mm": {
+    "left_hand": [-150, 0],
+    "right_hand": [150, 0],
+    "energy": [-200, 200],
+    "gravity": [200, 200]
+  },
+  "tile_mm": [190, 277],
+  "overlap_mm": 10,
+  "note": "Sheet size and hand-marker areas are design choices, not measured cloth/table dimensions. Cube offsets follow the inspected placed map. Physical setup and runtime alignment remain untested."
+}

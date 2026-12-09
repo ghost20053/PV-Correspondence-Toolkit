@@ -1,5 +1,44 @@
 # Appendix testing handoff
 
+## Adaptable full-scale and tiled layout checks — 9 December 2026
+
+- Added a 550 × 400 mm full-scale PDF/SVG and a seven-page A4 PDF containing
+  assembly instructions plus six tiles. The selected 300 mm hand spacing is a
+  design choice within the project activation band; it is not recovered cloth evidence.
+- Visually reviewed the full-scale master, all seven tiled pages and regenerated
+  guide/report pages. Tiles share 10 mm overlap and matching registration crosses.
+- Resource checks cover all current C04 links, page sizes/counts, SVG placement
+  coordinates, 35 mm footprints, native-scale tile translations/clipping and
+  horizontal/vertical 50 mm reference segments. Printing and headset testing
+  remain manual checks; no exact conference-cloth reproduction is claimed.
+- This supersedes the earlier decision below to withhold full-scale/tiled files:
+  those earlier limits still apply to an exact historical reproduction, but the
+  user has requested and authorised an explicitly adaptable project-derived setup.
+
+## QUBED extension checks — 9 December 2026
+
+- C04 page checked in headless Microsoft Edge at 1440 × 1000 and 390 × 844.
+  No horizontal overflow or page script errors; the mobile navigation opened,
+  followed the QUBED link and returned to its collapsed state. Screenshots were
+  visually reviewed. This was a local file preview, not a deployed Pages test.
+- `python tools/qubed/check_resources.py` passed: 29 local C04 links/anchors,
+  expected PDF counts (5 guide, 4 report, 5 marker, 1 layout), A4 page geometry
+  and exact 35 mm cube footprint drawing dimensions.
+- All 15 PDF pages were rendered with Poppler and visually inspected for layout,
+  legibility and clipping. The editable HTML is an accessible companion; the
+  PDF is the checked print edition. Physical printer scaling still requires the
+  user to measure the two 50 mm reference lines.
+- Fresh read-only Unreal exports verified the current conference Blueprint
+  distance comparisons, spawn routes, placed transforms, mesh bounds and map
+  unit scale. See the C04 measurement report and evidence manifest. No headset,
+  gameplay, physical reproduction or participant validation was performed.
+- QUBED project status was clean after restoring the startup-only preference
+  ordering change. The toolkit's original downloadable documents and archive
+  assets were not edited. No existing JavaScript or CSS was changed.
+- `git diff --check` passed. The existing nine missing video files documented
+  below remain a separate archive issue. No full-scale/tiled cloth reproduction
+  is released until physical coordinates and correspondence are confirmed.
+
 Test the website on a desktop browser and a phone. Record the browser, device,
 page or section, steps taken, expected result and actual result for each issue.
 Include a screenshot where useful.
